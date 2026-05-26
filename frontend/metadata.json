@@ -1,0 +1,6 @@
+{
+  "name": "SiDANA Portal",
+  "description": "Desain ulang modern, minimalis, dan user-friendly untuk portal login dan dashboard pengelolaan dana sekolah SiDANA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
