@@ -16,12 +16,14 @@ class PengeluaranController extends Controller
     public function store(Request $request)
     {
         $request->validate([
+            'nama'     => 'required|string',
             'nominal'  => 'required|numeric',
             'kategori' => 'required|string',
             'catatan'  => 'nullable|string',
         ]);
 
         $data = Pengeluaran::create([
+            'nama'     => $request->nama,
             'nominal'  => $request->nominal,
             'kategori' => $request->kategori,
             'catatan'  => $request->catatan,
